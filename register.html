@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register Page - CHILL</title>
+    <!-- font of Londrina Solid & Lato-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Londrina+Solid:wght@100;300;400;900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- style -->
+    <link rel="stylesheet" href="/assets/css/register.css" />
+  </head>
+  <body>
+    <main class="login-container">
+      <header class="login-header">
+        <div id="wrapper-logo">
+          <img src="/assets/svg/logo.svg" alt="Logo CHILL" class="logo" />
+          <h1>CHILL</h1>
+        </div>
+        <div id="wrapper-header-text">
+          <h4>Daftar</h4>
+          <p>Selamat datang!</p>
+        </div>
+      </header>
+
+      <form action="/proses-login" method="post">
+        <div class="form-group">
+          <label class="input-label" for="username">Username</label>
+          <input
+            type="text"
+            id="username"
+            name="username"
+            placeholder="Masukkan username"
+            required
+          />
+        </div>
+
+        <div class="form-group" id="form-group-pw">
+          <label class="input-label" for="password">Kata Sandi</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Masukkan kata sandi"
+            required
+          />
+          <img
+            src="./assets/svg/toggle-pw.svg"
+            alt="an icon for hidden password"
+          />
+        </div>
+
+        <div class="form-group" id="form-group-pw">
+          <label class="input-label" for="password"
+            >Konfirmasi Kata Sandi</label
+          >
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Masukkan kata sandi"
+            required
+          />
+          <img
+            src="./assets/svg/toggle-pw.svg"
+            alt="an icon for hidden password"
+          />
+        </div>
+
+        <div class="form-links">
+          <p>Sudah punya akun? <a href="/login.html">Masuk</a></p>
+        </div>
+
+        <button type="submit" id="btn-primary" class="btn">Daftar</button>
+
+        <div class="separator">
+          <span>Atau</span>
+        </div>
+
+        <button type="button" class="btn">
+          <img
+            class="google-icon"
+            src="/assets/svg/google.svg"
+            alt="an icon logo of Google"
+          />
+          Daftar dengan Google
+        </button>
+      </form>
+    </main>
+  </body>
+</html>

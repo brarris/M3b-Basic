@@ -1,0 +1,279 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-image: url("/assets/images/bg-register.jpg");
+  background-repeat: no-repeat; /* Prevents the image from repeating */
+  background-size: cover; /* Scales the image to cover the entire container while maintaining aspect ratio */
+  background-position: center center; /* Centers the image horizontally and vertically */
+  background-attachment: fixed;
+  height: 100vh; /* Ensures the body takes up the full viewport height */
+  margin: 0;
+}
+
+.login-container {
+  margin: 100px 27px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #181a1cd6;
+  border-radius: 8px;
+  padding: 22.59px 24px;
+  max-width: 530px;
+}
+
+#wrapper-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo {
+  width: 25px;
+  height: 20px;
+  margin-right: 3px;
+}
+
+#wrapper-logo h1 {
+  color: white;
+  font-family: "Londrina Solid";
+  font-weight: 400;
+  font-size: 29px;
+  line-height: 110%;
+  letter-spacing: 0%;
+}
+
+#wrapper-header-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+#wrapper-header-text h4 {
+  font-family: "Lato";
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 140%;
+  letter-spacing: 0.2%;
+  color: white;
+  margin-bottom: 4.62px;
+}
+
+#wrapper-header-text p {
+  font-family: "Lato";
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 140%;
+  letter-spacing: 0.2%;
+  color: white;
+}
+
+form {
+  display: flex;
+  position: relative;
+  box-sizing: border-box;
+  flex-direction: column;
+  width: 100%;
+}
+
+.form-group {
+  display: flex;
+  position: relative;
+  /* align-items: center; */
+  /* justify-content: center; */
+  box-sizing: border-box;
+  flex-direction: column;
+}
+
+.input-label {
+  margin-bottom: 3.47px;
+  font-family: "Lato";
+  font-weight: 500;
+  font-size: 10px;
+  line-height: 140%;
+  letter-spacing: 0.2%;
+  color: white;
+}
+
+/* margin-top form-group-password session */
+#form-group-pw {
+  margin-top: 20px;
+}
+
+input {
+  background: transparent;
+  height: 28px;
+  border-radius: 12px;
+  border: 1px solid #e7e3fc3b;
+}
+
+:placeholder-shown {
+  font-family: "Lato";
+  font-weight: 400;
+  padding-left: 11.55px;
+  font-size: 9.24px;
+  line-height: 140%;
+  letter-spacing: 0.12px;
+}
+
+.form-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6.95px;
+}
+
+.form-links p {
+  font-family: "Lato";
+  font-size: 9px;
+  color: #c1c2c4;
+  font-weight: 400;
+  line-height: 140%;
+  letter-spacing: 0.2%;
+}
+
+.form-links a {
+  text-decoration: none;
+  color: #c1c2c4;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+#form-group-pw img {
+  position: absolute;
+  /* transform: rotateX(50%); */
+  display: flex;
+  top: 59%;
+  right: 10px;
+  width: 11px;
+  height: 9.5px;
+}
+
+/* button style */
+#btn-primary {
+  margin-top: 20px;
+  background-color: #3d4142;
+}
+
+.btn {
+  background: transparent;
+  border: 1px solid #3d4142;
+  border-radius: 13.86px;
+  font-family: "Lato";
+  font-weight: 600;
+  font-size: 10px;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+  color: white;
+  height: 27.15px;
+}
+
+.separator {
+  margin: 4px auto;
+  font-family: "Lato";
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+  color: #9d9ea1;
+}
+
+.google-icon {
+  margin-right: 8px;
+}
+
+@media screen and (width >= 630px) {
+  .login-container {
+    margin: 100px auto;
+  }
+}
+
+@media screen and (width >= 1024px) {
+  .login-container {
+    padding: 40px;
+    border-radius: 16px;
+  }
+
+  form {
+    width: 100%;
+  }
+
+  .logo {
+    width: 42.6px;
+    height: 36.35px;
+    margin-right: 8.17px;
+  }
+
+  #wrapper-logo h1 {
+    font-size: 50px;
+  }
+
+  #wrapper-header-text h4 {
+    font-size: 32px;
+    margin-bottom: 8px;
+  }
+
+  #wrapper-header-text p {
+    font-size: 16px;
+    margin-bottom: 37px;
+  }
+
+  .input-label {
+    font-size: 18px;
+    margin-bottom: 6px;
+  }
+
+  :placeholder-shown {
+    font-size: 16px;
+    padding-left: 20px;
+  }
+
+  input {
+    height: 50px;
+    border-radius: 24px;
+  }
+
+  #form-group-pw img {
+    width: 18.5px;
+    height: 15.85px;
+    margin-right: 20.85px;
+    top: 62%;
+  }
+
+  .form-links {
+    margin-top: 12px;
+  }
+
+  .form-links a {
+    font-size: 16px;
+  }
+
+  .form-links p {
+    font-size: 14px;
+  }
+
+  #btn-primary {
+    margin-top: 37px;
+  }
+
+  .btn {
+    height: 50px;
+    border-radius: 24px;
+    font-size: 16px;
+  }
+
+  .separator {
+    margin: 8px auto;
+    font-size: 14px;
+  }
+
+  .google-icon {
+    width: 18px;
+    height: 18px;
+  }
+}

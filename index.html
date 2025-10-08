@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Page - CHILL</title>
+    <!-- font of Londrina Solid & Lato-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Londrina+Solid:wght@100;300;400;900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- styles -->
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="main-navigation">
+        <a href="/index.html" class="logo">
+          <img
+            id="logo-chill"
+            src="./assets/svg/logo.svg"
+            alt="an logo of CHILL"
+          />
+          <h1>CHILL</h1>
+        </a>
+        <ul>
+          <li><a href="/login.html">Series</a></li>
+          <li><a href="/film">Film</a></li>
+          <li><a href="/my-list">Daftar Saya</a></li>
+        </ul>
+      </nav>
+
+      <div class="user-profile">
+        <a
+          href="#"
+          aria-haspopup="true"
+          aria-expanded="false"
+          aria-label="Buka menu profil"
+        >
+          <img
+            id="header-avatar"
+            src="./assets/svg/avatar.svg"
+            alt="Avatar pengguna"
+          />
+          <img
+            id="dropdown-nav"
+            src="./assets/svg/dropdown-nav.svg"
+            alt="an icon for dropdown profile nav"
+          />
+        </a>
+
+        <!-- <nav class="profile-menu">
+          <ul>
+            <li><a href="/profile">Profil Saya</a></li>
+            <li><a href="/premium">Ubah Premium</a></li>
+            <li><a href="/logout">Keluar</a></li>
+          </ul>
+        </nav> -->
+      </div>
+    </header>
+    <main>
+      <!--  -->
+      <section class="hero-section">
+        <img
+          id="bg-hero"
+          src="./assets/svg/bg-hero-1024px.svg"
+          alt="sebuah potongan gambar dari film Duty After School"
+        />
+        <article class="featured-movie">
+          <div class="hero-content">
+            <div class="hero-headline">
+              <h4>Duty After School</h4>
+              <p>
+                Sebuah benda tak dikenal mengambil alih dunia. Dalam
+                keputusasaan, Departemen Pertahanan mulai merekrut lebih banyak
+                tentara, termasuk siswa sekolah menengah. Mereka pun segera
+                menjadi pejuang garis depan dalam perang.
+              </p>
+            </div>
+            <!--  -->
+            <div class="hero-buttons">
+              <div class="button-left">
+                <button class="btn button-play">Mulai</button>
+                <button class="btn button-info">
+                  <img
+                    id="info-icon"
+                    src="./assets/svg/info-icon.svg"
+                    alt="an icon for detail info"
+                  />Selengkapnya
+                </button>
+                <span class="btn-age">18+</span>
+              </div>
+              <button class="button-volume">
+                <img src="./assets/svg/volume.svg" alt="an icon for sound" />
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="continue-watching">
+        <h5>Melanjutkan Tonton Film</h5>
+        <div class="movie-list-container">
+          <!-- landscape card 1 -->
+          <div class="landscape-card-movie">
+            <img
+              class="poster-img"
+              src="./assets/svg/movie/dont-look-up.svg"
+              alt="poster movie of dont look up"
+            />
+            <div class="rating-card">
+              <p>Don't Look Up</p>
+              <span>
+                <img
+                  src="./assets/svg/rating-star.svg"
+                  alt="an icon star of rating"
+                />
+                4.5/5
+              </span>
+            </div>
+          </div>
+
+          <!-- landscape card 2 -->
+          <div class="landscape-card-movie">
+            <img
+              class="poster-img"
+              src="./assets/svg/movie/the-tommorow-war.svg"
+              alt="poster movie of dont look up"
+            />
+            <div class="rating-card">
+              <p>The Tommorow War</p>
+              <span>
+                <img
+                  src="./assets/svg/rating-star.svg"
+                  alt="an icon star of rating"
+                />
+                4.8/5
+              </span>
+            </div>
+          </div>
+
+          <!-- landscape card 3 -->
+          <div class="landscape-card-movie">
+            <img
+              class="poster-img"
+              src="./assets/svg/movie/Sonic 2.svg"
+              alt="poster movie of dont look up"
+            />
+            <div class="rating-card">
+              <p>Sonic 2</p>
+              <span>
+                <img
+                  src="./assets/svg/rating-star.svg"
+                  alt="an icon star of rating"
+                />
+                4.7/5
+              </span>
+            </div>
+          </div>
+
+          <!-- landscape card 4 -->
+          <div class="landscape-card-movie">
+            <img
+              class="poster-img"
+              src="./assets/svg/head-movie/a-man-called-otto.svg"
+              alt="the poster movie of A man Called Otto"
+            />
+            <div class="rating-card">
+              <p>A Man Called Otto</p>
+              <span>
+                <img
+                  src="./assets/svg/rating-star.svg"
+                  alt="an icon star of rating"
+                />
+                4.9/5
+              </span>
+            </div>
+          </div>
+
+          <!-- landscape card 5 -->
+          <div class="landscape-card-movie">
+            <img
+              class="poster-img"
+              src="./assets/svg/head-movie/baymax.svg"
+              alt="the poster movie of Baymax"
+            />
+            <div class="rating-card">
+              <p>BAYMAX</p>
+              <span>
+                <img
+                  src="./assets/svg/rating-star.svg"
+                  alt="an icon star of rating"
+                />
+                4.85/5
+              </span>
+            </div>
+          </div>
+
+          <!-- landscape card 6 -->
+          <div class="landscape-card-movie">
+            <img
+              class="poster-img"
+              src="./assets/svg/head-movie/big-hero-6.svg"
+              alt="the poster movie of big hero 6"
+            />
+            <div class="rating-card">
+              <p>Big Hero 6</p>
+              <span>
+                <img
+                  src="./assets/svg/rating-star.svg"
+                  alt="an icon star of rating"
+                />
+                4.78/5
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="top-rated">
+        <h5>Top Rating Film dan Series Hari ini</h5>
+        <div class="movie-grid">
+          <!-- list 1 -->
+          <article class="movie-poster">
+            <a href="#">
+              <img
+                class="movie-poster-img"
+                src="./assets/svg/movie/suzume.svg"
+                alt="the movie poster of Suzume"
+              />
+              <span class="badge">Episode Baru</span>
+            </a>
+          </article>
+          <!-- list 2 -->
+          <article class="movie-poster">
+            <a href="#">
+              <img
+                class="movie-poster-img"
+                src="./assets/svg/movie/jurassic-world-dominion.svg"
+                alt="the movie poster of Jurassic World dominion"
+              />
+            </a>
+          </article>
+          <!-- list 3 -->
+          <article class="movie-poster">
+            <a href="#">
+              <img
+                class="movie-poster-img"
+                src="./assets/svg/movie/all-of-us-are-dead.svg"
+                alt="the movie poster of All of Us are dead"
+              />
+            </a>
+          </article>
+          <!-- list 4 -->
+          <article class="movie-poster">
+            <a href="#">
+              <img
+                class="movie-poster-img"
+                src="./assets/svg/movie/doctor-strange-Multiverse.svg"
+                alt="the movie poster of Doctor Strange multiverse of madness"
+              />
+              <span class="badge">Episode Baru</span>
+            </a>
+          </article>
+          <!-- list 5 -->
+          <article class="movie-poster">
+            <a href="#">
+              <img
+                class="movie-poster-img"
+                src="./assets/svg/movie/little-mermaid.svg"
+                alt="the movie poster of the little mermaid"
+              />
+            </a>
+          </article>
+          <!-- list 6 -->
+          <article class="movie-poster">
+            <a href="#">
+              <img
+                class="movie-poster-img"
+                src="./assets/svg/movie/the-devil-all-the-time.svg"
+                alt="the movie poster of The devil all the time"
+              />
+              <span class="badge">Episode Baru</span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="trending-movies">
+        <h5>Film Trending</h5>
+        <div class="movie-grid">
+          <!-- list 1 -->
+          <article class="movie-poster">
+            <a href="#">
+              <img
+                class="movie-poster-img"
+                src="./assets/svg/movie/the-tommorow-war-2.svg"
+                alt="the movie poster of The Tommorow War season 2"
+              />
+              <span class="badge badge-top">Top 10</span>
+            </a>
+          </article>
+          <!-- list 2 -->
+          <article class="movie-poster">
+            <a href="#">
+              <img
+                class="movie-poster-img"
+                src="./assets/svg/movie/and-man-quantumania.svg"
+                alt="the movie poster of Ant-Man and the Wasp: Quantumania"
+              />
+              <span class="badge badge-top">Top 10</span>
+            </a>
+          </article>
+          <!-- list 3 -->
+          <article class="movie-poster">
+            <a href="#">
+              <img
+                class="movie-poster-img"
+                src="./assets/svg/movie/guardian-galaxy-v3.svg"
+                alt="the movie poster of Guardians of the Galaxy Vol. 3"
+              />
+              <span class="badge badge-top">Top<br />10</span>
+            </a>
+          </article>
+          <!-- list 4 -->
+          <article class="movie-poster">
+            <a href="#">
+              <img
+                class="movie-poster-img"
+                src="./assets/svg/movie/the-devil-all-the-time.svg"
+                alt="the movie poster of the devil all the time"
+              />
+            </a>
+          </article>
+          <!-- list 5 -->
+          <article class="movie-poster">
+            <a href="#">
+              <img
+                class="movie-poster-img"
+                src="./assets/svg/movie/the-devil-all-the-time.svg"
+                alt="the movie poster of the devil all the time"
+              />
+            </a>
+          </article>
+          <!-- list 6 -->
+          <article class="movie-poster">
+            <a href="#">
+              <img
+                class="movie-poster-img"
+                src="./assets/svg/movie/the-devil-all-the-time.svg"
+                alt="the movie poster of the devil all the time"
+              />
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="new-released">
+        <h5>Rilis Baru</h5>
+        <div class="movie-grid">
+          <!-- list 1 -->
+          <article class="movie-poster">
+            <a href="#">
+              <img
+                class="movie-poster-img"
+                src="./assets/svg/movie/little-mermaid.svg"
+                alt="the movie poster of The Little Mermaid"
+              />
+              <span class="badge badge-top">Top 10</span>
+            </a>
+          </article>
+          <!-- list 2 -->
+          <article class="movie-poster">
+            <a href="#">
+              <img
+                class="movie-poster-img"
+                src="./assets/svg/movie/duty-after-school.svg"
+                alt="the movie poster of Duty After School"
+              />
+              <span class="badge">Episode Baru</span>
+            </a>
+          </article>
+          <!-- list 3 -->
+          <article class="movie-poster">
+            <a href="#">
+              <img
+                class="movie-poster-img"
+                src="./assets/svg/movie/big-hero-6.svg"
+                alt="the movie poster of Big Hero 6"
+              />
+            </a>
+          </article>
+          <!-- list 4 -->
+          <article class="movie-poster">
+            <a href="#">
+              <img
+                class="movie-poster-img"
+                src="./assets/svg/movie/all-of-us-are-dead.svg"
+                alt="the movie poster of All of Us Are Dead"
+              />
+              <span class="badge">Episode Baru</span>
+            </a>
+          </article>
+          <!-- list 5 -->
+          <article class="movie-poster">
+            <a href="#">
+              <img
+                class="movie-poster-img"
+                src="./assets/svg/movie/all-of-us-are-dead.svg"
+                alt="the movie poster of All of Us Are Dead"
+              />
+            </a>
+          </article>
+          <!-- list 6 -->
+          <article class="movie-poster">
+            <a href="#">
+              <img
+                class="movie-poster-img"
+                src="./assets/svg/movie/all-of-us-are-dead.svg"
+                alt="the movie poster of All of Us Are Dead"
+              />
+              <span class="badge">Episode Baru</span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div class="footer-info">
+          <div class="logo">
+            <img
+              id="logo-chill"
+              src="/assets/svg/logo.svg"
+              alt="the logo of CHILL app"
+            />
+            <h1>CHILL</h1>
+          </div>
+          <p class="copyright">&copy;2025 Chill All Rights Reserved</p>
+        </div>
+
+        <nav class="footer-links">
+          <ul class="footer-links-mobile">
+            <li>
+              <a href="/genre">
+                <span>Genre</span>
+                <span class="arrow">&rsaquo;</span>
+              </a>
+            </li>
+            <li>
+              <a href="/bantuan">
+                <span>Bantuan</span>
+                <span class="arrow">&rsaquo;</span>
+              </a>
+            </li>
+          </ul>
+
+          <div class="footer-links-desktop">
+            <div class="genre-links">
+              <h5>Genre</h5>
+              <ul>
+                <li><a href="#">Aksi</a></li>
+                <li><a href="#">Anak-anak</a></li>
+                <li><a href="#">Anime</a></li>
+                <li><a href="#">Britania</a></li>
+                <li><a href="#">Drama</a></li>
+                <li><a href="#">Fantasi Ilmiah</a></li>
+                <li><a href="#">Kejahatan</a></li>
+                <li><a href="#">KDrama</a></li>
+                <li><a href="#">Komedi</a></li>
+                <li><a href="#">Sains & Alam</a></li>
+                <li><a href="#">Thriller</a></li>
+              </ul>
+            </div>
+            <div class="bantuan-links">
+              <h5>Bantuan</h5>
+              <ul>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Kontak Kami</a></li>
+                <li><a href="#">Privasi</a></li>
+                <li><a href="#">Syarat & Ketentuan</a></li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </footer>
+      <!--  -->
+    </main>
+  </body>
+</html>
