@@ -9,4 +9,182 @@
 
 body {
   background-color: #181a1c;
+  font-family: "Lato";
+  padding-top: 61px;
 }
+
+/* start header navigation */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #181a1c;
+  z-index: 1000;
+}
+
+nav {
+  margin: 6px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul {
+  list-style: none;
+}
+
+ul li {
+  display: inline-block;
+  position: relative;
+}
+
+ul li a {
+  line-height: 140%;
+  letter-spacing: 0.2px;
+  display: block;
+  padding: 15px 0;
+  text-decoration: none;
+  color: #ffff;
+  font-size: 10px;
+  font-weight: 500;
+  font-style: normal;
+}
+
+/* nav-right*/
+ul li ul.dropdown li {
+  display: block;
+}
+
+ul li ul.dropdown {
+  /* width: 100%; */
+  background-color: #181a1c;
+  position: absolute;
+  z-index: 999;
+  display: none;
+  top: 71%;
+  margin-top: 4px;
+  width: 115px;
+  height: 90px;
+  right: 0;
+
+  border-radius: 4px;
+  box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.25);
+}
+
+ul li ul.dropdown li {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+}
+
+ul li ul.dropdown li a {
+  padding: 8px 12px 8px 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+ul li a:hover {
+  color: #3254ff;
+}
+
+ul li:hover ul.dropdown {
+  display: block;
+}
+/* nav-right*/
+
+#logo-chill {
+  width: 17px;
+  height: 15px;
+}
+
+#avatar-logo {
+  width: 20px;
+  height: 20px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.nav-left ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.nav-left ul li {
+  margin-right: 12px;
+}
+
+.header-logo {
+  display: flex;
+  gap: 4px;
+}
+
+.header-logo h1 {
+  display: none;
+}
+
+@media (width >= 1024px) {
+  body {
+    padding-top: 115.203px;
+  }
+
+  nav {
+    margin: 25px 80px;
+  }
+
+  .nav-right {
+    gap: 8px;
+  }
+
+  .nav-left ul li {
+    margin-right: 80px;
+  }
+
+  ul li a {
+    font-size: 18px;
+  }
+
+  ul li ul.dropdown {
+    width: 185px;
+    height: 125px;
+    top: 84%;
+  }
+
+  .header-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #avatar-logo {
+    width: 40px;
+    height: 40px;
+  }
+
+  #logo-chill {
+    width: 25px;
+    height: 22px;
+  }
+
+  #header-arrow-down {
+    width: 28px;
+    height: 28px;
+  }
+
+  .header-logo h1 {
+    display: flex;
+    font-family: "Londrina Solid";
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 110%;
+    letter-spacing: 0;
+  }
+}
+/* end header navigation */

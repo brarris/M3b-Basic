@@ -1,0 +1,592 @@
+@import url(./global.css);
+
+/* start hero-section */
+.hero-section {
+  height: 225px;
+  position: relative;
+}
+
+#bg-hero {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  object-fit: cover;
+}
+
+.hero-content {
+  position: absolute;
+  bottom: 40px;
+  right: 18px;
+  left: 22px;
+}
+
+.hero-headline {
+  color: #ffff;
+}
+
+.hero-headline h4 {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 120%;
+  letter-spacing: 0;
+  margin-bottom: 12px;
+}
+
+.hero-headline p {
+  max-width: 668px;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+  margin-bottom: 12px;
+  text-align: left;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+/* start buttons */
+.hero-buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.button-left {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #ffff;
+  border-radius: 48px;
+  border: 1px solid transparent;
+}
+
+.button-play {
+  background-color: #0f1e93;
+}
+
+.button-info {
+  display: flex;
+  gap: 8px;
+  background-color: #22282a;
+}
+
+.btn-age {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 4px;
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+  color: #c1c2c4;
+  border: 1px solid #c1c2c4;
+  border-radius: 24px;
+}
+
+#btn-volume {
+  width: 12px;
+  height: 12px;
+}
+
+.button-volume {
+  padding: 6px;
+  border: 1px solid #c1c2c4;
+  border-radius: 19px;
+  background: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* end buttons */
+
+@media (width >= 1024px) {
+  body {
+    padding-top: 115.203px;
+  }
+
+  .hero-section {
+    height: 587px;
+  }
+
+  .hero-content {
+    right: 0;
+    bottom: 0;
+    left: 0;
+  }
+
+  .hero-headline h4 {
+    font-size: 48px;
+    margin-bottom: 20px;
+  }
+
+  .hero-headline p {
+    font-size: 18px;
+    height: 75px;
+    margin-bottom: 40px;
+    display: block;
+    -webkit-line-clamp: unset;
+    -webkit-box-orient: unset;
+    overflow: visible;
+    text-overflow: clip;
+  }
+
+  #info-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .button-left {
+    gap: 10px;
+  }
+
+  .btn {
+    padding: 10px 26px;
+    font-size: 16px;
+    border-radius: 48px;
+  }
+
+  .btn-age {
+    padding: 10px;
+    font-size: 18px;
+    font-weight: 400;
+    border-radius: 24px;
+  }
+
+  .button-info {
+    justify-content: center;
+    align-items: center;
+  }
+
+  .button-volume {
+    padding: 13px;
+    border-radius: 24px;
+  }
+
+  #btn-volume {
+    width: 18px;
+    height: 18px;
+  }
+}
+/* end hero-section */
+
+/* start continue-watching section */
+.continue-watching {
+  margin: 20px;
+  position: relative; /* agar bisa full-width */
+}
+
+.continue-watching h5 {
+  color: #ffff;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 120%;
+  letter-spacing: 0;
+  margin: 20px auto 20px 0;
+}
+
+@media (width >= 1024px) {
+  .continue-watching {
+    margin: 40px 80px;
+  }
+
+  .continue-watching h5 {
+    font-size: 32px;
+    line-height: 110%;
+    font-weight: 700;
+    letter-spacing: 0;
+  }
+
+  .movie-list-wrapper {
+    margin-top: 40px;
+  }
+}
+
+/* Wrapper untuk list film dan panah */
+.movie-list-wrapper {
+  position: relative; /* Kunci agar panah bisa diposisikan absolut terhadap wrapper ini */
+  display: flex;
+  align-items: center;
+}
+
+/* Tombol Panah (Styling Dasar) */
+.arrow {
+  display: none; /* Sembunyikan panah di mobile (mobile-first) */
+  position: absolute; /* Posisi absolut relatif terhadap .movie-list-wrapper */
+  z-index: 10;
+  background-color: #2f3334;
+  border: 1px solid #e7e3fc3b;
+  border-radius: 50%; /* Membuatnya bulat */
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+  /* display: flex; */
+  justify-content: center;
+  align-items: center;
+}
+
+/* Posisi spesifik untuk panah kiri dan kanan */
+.arrow-left {
+  left: -24px; /* Setengah lebar panah, agar menempel di luar sisi kiri */
+}
+
+.arrow-right {
+  right: -24px; /* Setengah lebar panah, agar menempel di luar sisi kanan */
+}
+
+/* Tampilkan panah hanya di layar besar (desktop) */
+@media (width >= 1024px) {
+  .arrow {
+    display: flex; /* Tampilkan kembali panah */
+  }
+}
+
+.movie-list-container {
+  display: flex;
+  gap: 16px;
+  overflow: scroll hidden;
+  scroll-behavior: smooth;
+  border-radius: 4px;
+}
+
+/* Sembunyikan scrollbar untuk Chrome, Safari dan Opera */
+.movie-list-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* Sembunyikan scrollbar untuk IE, Edge dan Firefox */
+.movie-list-container {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.landscape-card-movie {
+  height: 151px;
+  width: 309px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.landscape-card-movie::after {
+  content: ""; /* Wajib ada untuk pseudo-element */
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 4px; /* Samakan dengan border-radius gambar */
+  /* Kode gradient yang Anda inginkan */
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 37.04%,
+    rgba(0, 0, 0, 0.5) 100%
+  );
+  z-index: 1; /* Pastikan gradient berada di atas gambar */
+}
+
+.poster-img {
+  width: 309px;
+  height: 151px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.rating-card {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  bottom: 16px;
+  color: #ffff;
+  font-size: 14px; /* font-size rating card movie */
+  font-weight: 700;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+  z-index: 2;
+}
+
+.rating-card p {
+  padding-left: 16px;
+}
+
+.rating-card span {
+  padding-right: 16px;
+}
+/* end continue-watching section */
+
+/* start top-rated section */
+.top-rated {
+  margin: 20px;
+}
+
+.top-rated h5 {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: 0%;
+  color: white;
+  margin: 0 auto 20px 0;
+}
+
+@media (width >= 1024px) {
+  .top-rated {
+    margin: 40px 80px;
+  }
+}
+
+.movie-grid {
+  display: flex;
+  /* overflow-y: scroll; */
+  overflow: scroll hidden;
+  gap: 16px;
+}
+
+/* Sembunyikan scrollbar untuk Chrome, Safari dan Opera */
+.movie-grid::-webkit-scrollbar {
+  display: none;
+}
+
+/* Sembunyikan scrollbar untuk IE, Edge dan Firefox */
+.movie-grid {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.movie-poster {
+  width: 96px;
+  height: 144px;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.movie-poster-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 4px;
+}
+
+.badge {
+  position: absolute;
+  color: #fff;
+  top: 8px;
+  left: 8px;
+  font-size: 6px;
+  font-weight: 700;
+  padding: 3px 5px;
+  background-color: #0f1e93;
+  border-radius: 12px;
+}
+/* end top-rated section */
+
+/* start trending-movies section */
+.trending-movies {
+  margin: 20px;
+}
+
+.trending-movies h5 {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: 0%;
+  color: white;
+  margin: 0 auto 20px 0;
+}
+
+@media (width >= 1024px) {
+  .trending-movies {
+    margin: 40px 80px;
+  }
+}
+/* end trending-movies section */
+
+.badge-top {
+  background-color: #d0021b; /* Warna merah untuk badge */
+  left: auto; /* Menimpa style dari .badge */
+  top: 0;
+  right: 4.6px;
+
+  /* Properti untuk perataan dan ukuran */
+  width: 15px;
+  height: 22px;
+  font-size: 6px;
+  font-weight: 400;
+  line-height: 140%;
+  border-radius: 0 4px;
+  letter-spacing: 0.1px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+/* end trending-movies section */
+
+/* start new-released section */
+.new-released {
+  margin: 20px;
+}
+
+.new-released h5 {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 120%;
+  letter-spacing: 0%;
+  color: white;
+  margin: 0 auto 20px 0;
+}
+
+@media (width >= 1024px) {
+  .new-released {
+    margin: 40px 80px;
+  }
+}
+/* end new-released section */
+
+/* start footer */
+.site-footer {
+  border-top: 1px solid #e7e3fc3b;
+}
+
+/* start footer-info */
+.footer-info {
+  margin: 20px;
+}
+
+.logo {
+  margin: 0 auto 16px 0;
+  padding: 3px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 3px;
+}
+
+.logo h1 {
+  color: #ffff;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 110%;
+  letter-spacing: 0;
+  font-family: "Londrina Solid";
+}
+
+/* .logo img {
+  width: 24px;
+  height: 21px;
+} */
+
+.copyright {
+  color: #c1c2c4;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+}
+/* end footer-info */
+
+/* start nav footer-links */
+.footer-links {
+  margin: 20px;
+}
+
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+  margin-bottom: 2px;
+  color: #ffff;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Sembunyikan footer versi desktop pada mobile */
+.footer-links-desktop {
+  display: none;
+}
+/* end nav footer-links */
+/* end footer */
+
+@media (width >= 1024px) {
+  .hero-section {
+    height: 450px;
+  }
+
+  .hero-content {
+    margin: 272px 80px 80px 80px;
+  }
+
+  .main-navigation h1 {
+    display: flex;
+  }
+
+  .main-navigation h1 {
+    display: flex;
+  }
+
+  .site-footer {
+    padding: 60px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  /* Sembunyikan footer versi mobile pada desktop */
+  .footer-links-mobile {
+    display: none;
+  }
+
+  /* Tampilkan footer versi desktop dan atur gayanya */
+  .footer-links-desktop {
+    display: flex;
+    gap: 70px;
+  }
+
+  .footer-links-desktop h5 {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+    color: #ffff;
+    margin-bottom: 16px;
+  }
+
+  .footer-links-desktop ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px 40px;
+  }
+
+  .footer-links-desktop a {
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 400;
+    color: #c1c2c4;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+  }
+
+  .bantuan-links ul {
+    grid-template-columns: 1fr;
+  }
+}
+/* end footer */
+
+.biru-section {
+  background-color: aqua;
+  height: 2000px;
+}
